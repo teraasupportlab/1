@@ -10,7 +10,7 @@
 :root{color-scheme:dark}
 *{box-sizing:border-box}
 body{margin:0;min-height:100svh;display:grid;place-items:center;padding:24px;color:#fff;font-family:Arial,Helvetica,sans-serif;background:radial-gradient(ellipse at 10% 0%,#273350 0,transparent 55%),radial-gradient(ellipse at 95% 90%,#542714 0,transparent 55%),#0b0e16}
-main{width:min(100%,1280px);padding:28px;border:1px solid #ff590080;border-radius:24px;background:linear-gradient(125deg,#101b32ed,#25324de8 60%,#57332de0);box-shadow:0 0 35px #ff590018}
+main{width:min(100%,1100px);padding:28px;border:1px solid #ff590080;border-radius:24px;background:linear-gradient(125deg,#101b32ed,#25324de8 60%,#57332de0);box-shadow:0 0 35px #ff590018}
 header{display:flex;align-items:center;gap:24px;margin-bottom:24px}
 header img{width:115px;height:auto;display:block}
 header div{flex:1}
@@ -18,7 +18,7 @@ h1{font-size:clamp(24px,3.8vw,36px);line-height:1.1;letter-spacing:-.03em;margin
 header p{margin:0;color:#c7d1e2;font-size:16px;line-height:1.4}
 .terug{color:#fff;font-size:15px;text-decoration:none;white-space:nowrap;padding:12px 16px;border:1px solid #ffffff40;border-radius:12px}
 .terug:hover{border-color:#ff7c35}
-.shows{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.shows{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
 .show{display:flex;flex-direction:column;overflow:hidden;color:#fff;text-decoration:none;background:#101827;border:1px solid color-mix(in srgb,var(--accent) 65%,transparent);border-radius:17px;transition:transform .2s,border-color .2s}
 .show:hover{transform:translateY(-4px);border-color:var(--accent)}
 .show img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover}
@@ -30,12 +30,11 @@ h2{font-size:24px;line-height:1.2;letter-spacing:-.02em;margin:0 0 8px}
 a:focus-visible{outline:3px solid #fff;outline-offset:3px}
 footer{margin-top:20px;color:#aab6c9;font-size:14px;line-height:1.4}
 @media(min-width:651px) and (max-height:800px){
-  body{padding:10px}main{padding:16px;width:min(100%,1180px)}
+  body{padding:10px}main{padding:16px;width:min(100%,960px)}
   header{margin-bottom:12px}header img{width:92px}
   .show img{aspect-ratio:2/1}.tekst{padding:12px 16px 14px}.tekst p:not(.plek){margin-bottom:12px}
   h2{font-size:21px;margin-bottom:4px}.plek{margin-bottom:3px}footer{margin-top:10px}
 }
-@media(min-width:651px) and (max-width:900px){.shows{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:650px){
   body{padding:12px}main{padding:18px}
   header{flex-wrap:wrap;gap:14px;justify-content:space-between}header img{width:95px}header div{order:3;flex-basis:100%}
@@ -48,7 +47,7 @@ footer{margin-top:20px;color:#aab6c9;font-size:14px;line-height:1.4}
 <main>
 <header>
   <img src="logo.png" alt="Ter AA">
-  <div><h1>The AA-Team in concert</h1><p>Drie optredens van onze robotband. Zet je geluid aan.</p></div>
+  <div><h1>The AA-Team in concert</h1><p>Twee optredens van onze robotband. Zet je geluid aan.</p></div>
   <a class="terug" href="../">← Startpagina</a>
 </header>
 <div class="shows">
@@ -68,15 +67,6 @@ footer{margin-top:20px;color:#aab6c9;font-size:14px;line-height:1.4}
       <h2>Zet alles AAn</h2>
       <p>Een vol stadion, een lichtshow en vuurwerk. Kies zelf je camera. Duurt 4:27.</p>
       <b class="knop">Bekijk de stadionshow</b>
-    </span>
-  </a>
-  <a class="show" style="--accent:#5fd68a" href="https://teraasupportlab.github.io/The-AA-Team-Kerst/">
-    <img src="kerst.webp" alt="The AA-Team met kerstmutsen in een besneeuwd stadion met een grote kerstboom">
-    <span class="tekst">
-      <p class="plek">Optreden 3: het kerstoptreden</p>
-      <h2>Steek de lichtjes AAn</h2>
-      <p>Sneeuw, een grote kerstboom en een terugblik op 2026. Duurt 3:41.</p>
-      <b class="knop">Bekijk de kerstshow</b>
     </span>
   </a>
 </div>
